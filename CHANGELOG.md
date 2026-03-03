@@ -1,9 +1,11 @@
-# Change Log
+# Changelog
 
-All notable changes to the "vine-boom" extension will be documented in this file.
+## 0.0.4
+- Added easter egg: Small chance of a surprise fahhh sound playing instead of the vine boom
 
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
+## 0.0.3
+- Added icon
+- Added keywords and repository link
 
-## [Unreleased]
-
+## 0.0.1
 - Initial release

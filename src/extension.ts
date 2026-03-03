@@ -10,7 +10,7 @@ export function activate(context: vscode.ExtensionContext) {
     console.log('vine-boom: task ended with exit code', event.exitCode); 
     // exitCode of 0 = success, anything else = failure
     if (event.exitCode !== 0) {
-      playVineBoom(context);
+      playSound(context);
     }
   });
 
@@ -18,9 +18,13 @@ export function activate(context: vscode.ExtensionContext) {
   context.subscriptions.push(listener);
 }
 
-function playVineBoom(context: vscode.ExtensionContext) {
+function playSound(context: vscode.ExtensionContext) {
+  // Small chance of playing the easter egg fahhh sound instead of vine boom
+  const isEasterEgg = Math.random() < 0.067;
+  const soundFile = isEasterEgg ? 'fahhh.mp3' : 'vine-boom.mp3';
+
   // Resolve the absolute path to the bundled sound file
-  const soundPath = path.join(context.extensionPath, 'sounds', 'vine-boom.mp3');
+  const soundPath = path.join(context.extensionPath, 'sounds', soundFile);
 
   // Play audio using a platform-specific shell command — no extra npm deps needed
   const command = process.platform === 'win32'

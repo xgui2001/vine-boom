@@ -2,7 +2,7 @@
   "name": "vine-boom",
   "displayName": "Vine Boom",
   "description": "Plays the Vine boom sound effect when a terminal task exits with a non-zero error code.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "xgui2001",
   "icon": "images/icon.png",
   "repository": {
